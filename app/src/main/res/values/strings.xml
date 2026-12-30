@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Land Valuation</string>
+    <string name="app_full_title">Land &amp; Structure Valuation Calculator</string>
+    <string name="app_subtitle">Offline • Odisha 2026–28 Plinth Area Rates</string>
+    <string name="action_settings">Rate Settings</string>
+    <string name="action_reset">Reset All</string>
+    <string name="action_share">Share Summary</string>
+    <string name="action_back">Back</string>
+    <string name="part_a_title">Part A • Land Value</string>
+    <string name="part_b_title">Part B • Structure Value</string>
+    <string name="part_c_title">Part C • Valuation Summary</string>
+    <string name="add_structure">Add another structure</string>
+    <string name="consolidated_market_value">Consolidated Market Value</string>
+</resources>

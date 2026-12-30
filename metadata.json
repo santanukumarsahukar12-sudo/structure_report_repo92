@@ -1,0 +1,6 @@
+{
+  "name": "Land Valuation",
+  "description": "Offline Land and Structure Valuation Calculator using Odisha 2026-28 plinth area, flooring, roof, fittings, and depreciation rates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
